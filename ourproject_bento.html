@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Projects</title>
+  <style>
+    /* Floating WhatsApp button styles */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 60px;
+      height: 60px;
+      background-color: #25D366;
+      /* WhatsApp green */
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+      z-index: 1000;
+      transition: all 0.3s ease;
+    }
+
+    .whatsapp-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .whatsapp-btn img {
+      width: 35px;
+      height: 35px;
+    }
+
+
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f9f9f9;
+      min-height: 100vh;
+      overflow-x: hidden;
+      /* padding: 2rem; */
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body,
+    html {
+      width: 100%;
+      height: 100%;
+    }
+
+    nav {
+      width: 100%;
+      height: 80px;
+      /* position: fixed; */
+      background: white;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: white;
+      /* or semi-transparent like rgba(255, 255, 255, 0.9) */
+      z-index: 1000;
+      /* stay on top of other elements */
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      /* optional */
+    }
+
+    /* Give the main content a top margin to avoid hiding under the navbar */
+    main {
+      margin-top: 60px;
+      /* adjust to match navbar height */
+    }
+
+
+
+    .logo-img {
+      height: 40px;
+      vertical-align: middle;
+      margin-right: 10px;
+    }
+
+    label.logo {
+      font-size: 30px;
+      color: #1c92d2;
+      margin: 50px;
+      line-height: 80px;
+    }
+
+    nav ul {
+      float: right;
+      list-style-type: none;
+      margin-right: 40px;
+      font-family: 'Manrope', sans-serif;
+
+
+
+    }
+
+    nav ul li {
+      display: inline-block;
+      line-height: 80px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #1c92d2;
+      font-size: 20px;
+      text-transform: capitalize;
+      padding: 8px 20px;
+
+    }
+
+    .active {
+      /* margin-right: 50px; */
+      background-color: #1c92d2;
+      border-radius: 15px;
+      color: white;
+
+    }
+
+    nav ul li a {
+
+      position: relative;
+    }
+
+    /* Underline hover animation */
+    nav ul li a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 2px;
+      width: 0%;
+      background-color: #1a525e;
+      transition: width 0.4s ease;
+      margin-left: 10px;
+    }
+
+    nav ul li a:hover::after {
+      width: 80%;
+
+    }
+
+    a.active :hover {
+      color: white;
+      border-radius: 15px;
+      background-color: #00C19C;
+      transition: 0.3s;
+    }
+
+
+    #checkbtn {
+      float: right;
+      line-height: 80px;
+      margin-right: 10px;
+      font-size: 30px;
+      color: black;
+      display: none;
+
+    }
+
+    #check:checked~ul {
+      left: 0;
+    }
+
+    #check:checked~ul .active {
+      margin-right: 0px;
+    }
+
+    #check {
+      display: none;
+    }
+
+
+
+
+    @media(max-width:600px) {
+      label.logo {
+        font-size: 17px;
+        margin: 8px 20px;
+      }
+
+      .logo-img{
+        width:30px;
+        vertical-align: middle;
+        margin-right: 5px;
+        margin-left: 0px;
+      }
+
+    }
+
+    @media(max-width:1053px) {
+      #checkbtn {
+        display: block;
+      }
+
+      nav ul {
+        width: 100%;
+        height: 100vh;
+        background-color: white;
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        transition: 0.5s;
+        z-index: 1000;
+        flex-direction: column;
+
+      }
+
+
+      #check:checked~ul {
+        left: 0;
+      }
+
+      nav ul li {
+        display: block;
+        text-align: center;
+        line-height: 50px;
+        margin: 15px 0;
+      }
+
+      nav ul li a.active {
+        color: white;
+        border-radius: 50px;
+        background-color: #1c92d2;
+        padding: px;
+
+      }
+
+    }
+
+
+
+
+    .heading {
+      position: absolute;
+      top: -100px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 3rem;
+      font-family: 'Bebas Neue', cursive;
+      font-weight: bold;
+      color: rgb(51, 46, 46);
+      animation: slideDown 3s forwards;
+    }
+
+    @keyframes slideDown {
+      to {
+        top: 100px;
+      }
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+      margin-top: 180px;
+      padding: 1rem;
+    }
+
+    .card {
+      position: relative;
+      height: 350px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 15px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      color: white;
+      display: flex;
+      align-items: center;
+      transition: left 0.4s ease-in-out;
+    }
+
+    .card:hover .overlay {
+      left: 0;
+    }
+
+    .description {
+      padding: 1rem;
+      text-align: left;
+      font-size: 0.95rem;
+      width: 100%;
+    }
+
+    .description h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+      font-family: sans-serif;
+      color: #fff;
+    }
+
+    .description p {
+      font-size: 20px;
+      font-family: 'Manrope', sans-serif;
+      color: #ddd;
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+
+    }
+
+    button {
+      margin: 10px;
+      padding: 10px;
+      border-radius: 10px;
+      border: none;
+      background-color: rgb(0, 195, 255);
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    button:hover {
+      transform: scale(1.2);
+    }
+
+    .contactus-page {
+      text-align: center;
+      margin: 10px;
+    }
+
+    @media screen and (max-width: 768px) {
+      .heading {
+        font-size: 2rem;
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+      }
+
+      .description p {
+        font-size: 17px;
+        font-family: 'Manrope', sans-serif;
+        color: #ddd;
+        text-align: center;
+        line-height: 1.2;
+      }
+
+    }
+
+    /* faq */
+
+    .help-section-wrapper {
+      margin-top: 50px;
+      background: #f2fcfe;
+      padding: 0 20px;
+      padding-bottom: 20px;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .help-hero-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg, #e2f0ff 0%, #ffffff 100%);
+      padding: 40px 60px;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+
+    .help-hero-content {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .help-hero-content h2 {
+      font-size: 36px;
+      color: #1c1c1c;
+      margin-bottom: 10px;
+    }
+
+    #helpSearchBar {
+      padding: 12px 20px;
+      border-radius: 10px;
+      border: 2px solid #1c92d2;
+      width: 100%;
+      max-width: 400px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .help-illustration {
+      position: relative;
+      margin-left: 40px;
+    }
+
+    .help-illustration img {
+      max-width: 320px;
+      height: auto;
+      border-radius: 20px;
+      filter: drop-shadow(0 0 25px rgba(226, 240, 255, 0.8));
+      backdrop-filter: blur(4px);
+    }
+
+    .help-container {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 700px;
+      margin: 40px auto 60px auto;
+    }
+
+    #helpFaqList {
+      margin-top: 30px;
+    }
+
+    .help-faq-item {
+      border-bottom: 1px solid #ddd;
+      margin-bottom: 10px;
+    }
+
+    .help-question {
+      font-size: 18px;
+      font-weight: bold;
+      padding: 12px 20px;
+      background: #f2fcfe;
+      color: #1c92d2;
+      cursor: pointer;
+      border-left: 4px solid #1c92d2;
+      border-radius: 6px;
+    }
+
+    .help-answer {
+      padding: 12px 20px;
+      display: none;
+      text-align: left;
+      color: #333;
+      background: #ffffff;
+    }
+
+    .help-question:hover {
+      transition: 0.5s;
+      box-shadow: 2px 2px 8px #1c92d2;
+    }
+
+    .values-section {
+      margin-top: 40px;
+      width: 100%;
+      padding: 80px 20px;
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .values-container {
+      max-width: 1400px;
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 50px;
+    }
+
+    .values-content {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .values-heading {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 4rem;
+      color: black;
+      position: relative;
+      margin-bottom: 30px;
+      opacity: 0;
+      transform: translateX(-50px);
+    }
+
+    .values-heading::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 0;
+      height: 3px;
+      background: black;
+      animation: underlineGrow 1s forwards 0.5s;
+    }
+
+    .values-list {
+      list-style-type: disc;
+      padding-left: 20px;
+      font-family: 'Manrope', sans-serif;
+      font-size: 1.3rem;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      opacity: 0;
+      transform: translateX(-50px);
+    }
+
+    .values-list li {
+      line-height: 1.6;
+    }
+
+    .values-image-card {
+      flex: 1;
+      min-width: 300px;
+      max-width: 500px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .values-image-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    /* Animations */
+    @keyframes fadeInHeading {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes underlineGrow {
+      to {
+        width: 100%;
+      }
+    }
+
+    @keyframes moveLeftToRight {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    /* Animation classes triggered by Intersection Observer */
+    .values-heading.fade-in-heading {
+      animation: fadeInHeading 1s forwards;
+    }
+
+    .values-list.move-left-to-right {
+      animation: moveLeftToRight 1s forwards;
+    }
+
+    .total body {
+      margin: 0;
+      padding: 0;
+      color: #1f2937;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .contact-info {
+      margin-bottom: 2rem;
+    }
+
+
+
+    .total body {
+      margin: 0;
+      padding: 0;
+      color: #1f2937;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .contact-info {
+      margin-bottom: 2rem;
+    }
+
+    /* Contact Information Styles */
+    .contact-info {
+      background-color: white;
+      padding: 2rem 1.5rem;
+      max-width: 72rem;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 768px) {
+      .contact-info {
+        padding: 3rem;
+      }
+    }
+
+    .contact-heading {
+      font-size: 1.875rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      color: #7e22ce;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      font-size: 1.125rem;
+    }
+
+    .contact-link {
+      color: #2563eb;
+      transition: all 0.2s;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+      color: #1e40af;
+    }
+
+    /* Contact Section Styles */
+    .contact-section {
+      background: linear-gradient(to bottom right, white, #3b82f6, #e9d5ff);
+      min-height: 100vh;
+      padding: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .contact-section {
+        padding: 3rem;
+      }
+    }
+
+    .location-title {
+      font-weight: bold;
+      margin-bottom: 1.25rem;
+      font-size: 1.875rem;
+    }
+
+    .grid-container1 {
+      max-width: 80rem;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    @media (min-width: 768px) {
+      .grid-container1 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .map-container {
+      width: 100%;
+      height: 545px;
+      border-radius: 1.5rem;
+      overflow: hidden;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      border: 1px solid #e5e7eb;
+    }
+
+    .map-iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .form-container {
+      background-color: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(10px);
+      border-radius: 1.5rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+      padding: 2rem;
+      height: 545px;
+    }
+
+    .form-title {
+      font-size: 1.875rem;
+      font-weight: bold;
+      text-align: center;
+      color: white;
+      margin-bottom: 1.5rem;
+    }
+
+    .form-content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .input-group {
+      position: relative;
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      padding: 1rem;
+      border-radius: 0.375rem;
+      font-size: 0.875rem;
+      color: #111827;
+      border: 1px solid #d1d5db;
+      outline: none;
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: #2563eb;
+    }
+
+    .form-textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .form-submit {
+      background: linear-gradient(to right, white, #3b82f6, #9333ea);
+      color: white;
+      font-weight: 600;
+      padding: 0.75rem 1.5rem;
+      border-radius: 9999px;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s;
+      border: none;
+      cursor: pointer;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .form-submit:hover {
+      transform: scale(1.05);
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    /* Footer Styles */
+    .site-footer {
+      background-color: #111827;
+      color: white;
+      padding: 2.5rem 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .site-footer {
+        padding: 2.5rem 5rem;
+      }
+    }
+
+    .footer-grid1 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid1 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .footer-heading {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #1c92d2;
+    }
+
+    .footer-subheading {
+      font-size: 1.125rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .footer-text {
+      font-size: 0.875rem;
+      margin-bottom: 1rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.875rem;
+    }
+
+    .footer-link {
+      color: white;
+      transition: all 0.2s;
+    }
+
+    .footer-link:hover {
+      text-decoration: underline;
+    }
+
+    .footer-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .footer-input {
+      padding: 0.5rem;
+      border-radius: 0.25rem;
+      color: black;
+      border: none;
+      outline: none;
+    }
+
+    .footer-button {
+      background-color: #2563eb;
+      border-radius: 0.25rem;
+      padding: 0.5rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      border: none;
+      cursor: pointer;
+      color: white;
+      transition: all 0.2s;
+    }
+
+    .footer-button:hover {
+      background-color: #1d4ed8;
+    }
+
+    .footer-copyright {
+      text-align: center;
+      font-size: 0.875rem;
+      margin-top: 2.5rem;
+      border-top: 1px solid #374151;
+      padding-top: 1.5rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .values-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .values-content,
+      .values-image-card {
+        transform: none !important;
+        animation: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Road+Rage&family=Manrope:wght@200..800&display=swap"
+    rel="stylesheet" />
+
+
+</head>
+
+<body>
+  <a href="https://wa.me/+919753448117" class="whatsapp-btn" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Chat">
+  </a>
+
+  <div class="nav">
+    <nav>
+      <input type="checkbox" id="check" name="" value="">
+      <label for="check" id="checkbtn"><i class="fa-solid fa-bars"></i></label>
+      <label class="logo"> <img src="/DHAKADWEBSITE.HTML/logo dhakad.jpg.jpeg" alt="Logo"
+          class="logo-img">DHAKAD ENGINEERING SERVICES</label>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="index.html#our services">Our Services</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a class="active" href="#contact us">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+  <h1 class="heading">Our Projects</h1>
+
+  <div class="grid-container">
+
+    <div class="card" style="background-image: url('/DHAKADWEBSITE.HTML/1.jpg');">
+      <div class="overlay">
+        <div class="description">
+          <p>A sleek, modern tiny home crafted from a repurposed shipping container, nestled in tranquil woods.
+            Featuring a black exterior, expansive glass windows, and a raised wooden deck with potted plants, it blends
+            sustainable living with elegant design.</p>
+          <div class="contactus-page">
+            <button><a href="#contact us">Contact us </a></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('/DHAKADWEBSITE.HTML/2.png');">
+      <div class="overlay">
+        <div class="description">
+          <p>A two-story green structure made from repurposed shipping containers, set in a forest. The lower container
+            lies horizontally, while the upper sits perpendicularly, forming an overhang. Large windows, a balcony, and
+            visible construction materials reflect sustainable, in-progress, and innovative design.
+          </p>
+          <div class="contactus-page">
+            <button><a href="#contact us">Contact us </a></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('/DHAKADWEBSITE.HTML/3.png');">
+      <div class="overlay">
+        <div class="description">
+          <p>An elevated blue structure made of corrugated metal sheets, set on concrete or stone pillars in a dense
+            forest. Featuring open doorways and windows, it blends into its natural, remote surroundings—ideal for
+            eco-living, research, or nature retreats.
+          </p>
+          <div class="contactus-page">
+            <button><a href="#contact us">Contact us </a></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('/DHAKADWEBSITE.HTML/4.png');">
+      <div class="overlay">
+        <div class="description">
+          <p>A blue mobile home with white trim, elevated on wheels and designed for portability. It features two barred
+            windows, a side-mounted AC unit, and a rooftop deck with white railing. Surrounded by trees and outdoor
+            gear, it highlights compact, flexible living in nature.
+          </p>
+          <div class="contactus-page">
+            <button><a href="#contact us">Contact us </a></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('/DHAKADWEBSITE.HTML/5.png');">
+      <div class="overlay">
+        <div class="description">
+          <p>A two-story building with a red corrugated metal roof and a yellow water tank atop. The upper floor
+            features a balcony lined with wooden chairs, while the open lower level offers a seating area with tables
+            and chairs, suggesting a dining or recreational space. It sits on a manicured lawn with small trees, framed
+            by tall trees and a serene, partly cloudy sky.
+          </p>
+          <div class="contactus-page">
+            <button><a href="#contact us">Contact us </a></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('/DHAKADWEBSITE.HTML/6.jpg');">
+      <div class="overlay">
+        <div class="description">
+          <p>A gray shipping container transformed into a compact food stand, featuring a wood-finished serving counter
+            and an upward-opening front panel that doubles as an awning. Supported by metal braces, the awning shelters
+            a customer-facing counter. The interior is wood-lined, and the setup sits on a gravel lot with a fence and
+            another container nearby—showcasing a smart, stylish solution for mobile businesses.
+          </p>
+          <div class="contactus-page">
+            <button><a href="#contact us">Contact us </a></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('/DHAKADWEBSITE.HTML/7.png');">
+      <div class="overlay">
+        <div class="description">
+          <p>A compact prefabricated metal kiosk with a corrugated design, painted gray with red accents on the roof and
+            base. It features a closed roll-up shutter door and is slightly elevated on concrete blocks. Branded with
+            “Maxim Prefab,” the structure is set outdoors near trees and another building, hinting at a temporary or
+            construction-related use.
+          </p>
+          <div class="contactus-page">
+            <button><a href="#contact us">Contact us </a></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('/DHAKADWEBSITE.HTML/8.png');">
+      <div class="overlay">
+        <div class="description">
+          <p>A gray shipping container repurposed into a stylish food kiosk or shop, featuring a large upward-opening
+            service window supported by hydraulic arms. Inside, hanging lights and a serving counter are visible. Set on
+            a concrete surface with nearby greenery and buildings—including a pink structure—it highlights a smart,
+            adaptable approach to container-based commercial spaces.
+          </p>
+          <div class="contactus-page">
+            <button><a href="#contact us">Contact us </a></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('/DHAKADWEBSITE.HTML/9.png');">
+      <div class="overlay">
+        <div class="description">
+          <p>A striking modern building made from stacked shipping containers, showcasing a bold architectural design.
+            Painted in dark tones with bright green-framed glass windows, the structure combines horizontal and vertical
+            elements for a dynamic look. Set in a dry, open landscape with sparse vegetation and rocks, it exemplifies
+            sustainable, innovative construction.
+          </p>
+          <div class="contactus-page">
+            <button><a href="#contact us">Contact us </a></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('/DHAKADWEBSITE.HTML/10.png');">
+      <div class="overlay">
+        <div class="description">
+          <p>A small, beige prefabricated cabin with a flat roof and slight pitch. It features a central large window, a
+            door on the left side, and a small porch with railings. Elevated slightly off the ground, the cabin sits on
+            a construction site with some debris, surrounded by a similar structure and vegetation. This modular design
+            is ideal for temporary offices, guardhouses, or compact living spaces.
+          </p>
+          <div class="contactus-page">
+            <button><a href="#contact us">Contact us </a></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- FAQ -->
+
+  <section class="help-section-wrapper">
+    <div class="help-hero-section">
+      <div class="help-hero-content">
+        <h2>HOW CAN WE HELP YOU?</h2>
+        <input type="text" id="helpSearchBar" placeholder="Describe Your Issue...">
+      </div>
+      <div class="help-illustration">
+        <img width="250px"
+          src="https://media-hosting.imagekit.io/26cf06deda314147/WhatsApp_Image_2025-04-15_at_19.52.09_3c74684a-removebg-preview.png?Expires=1839390032&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=BGWRSP59YfNxwvO17JsfE-DUPJW8jWgEKPpeYQ51h5kVKKN3kFW7lpyWArMNNEKrVpAG7fDZKntEYoAi~HZS4bmbjYftg0JEZ1oUvGo~CMNNz5y3ErTzEg-gjPqtjwNQ72kUqNDQBmMHWNP0venmmQvalTsPnK1KII1VY5F1cdMPON~0IGRNklb4nQcCpvLZVan8iCg44BSNfZ89JO7BCcAWX-TyQJ-W6ZUDRpv9ULXgi5lYk7djK5iyQ041eFK1sP~ez4Da7xc9xpdShchddjO6F8OpYHzQXlDa0hs7nVJQ8m80tXr5roflshwjVeqxBtJDsQODdAn1dDFEQCd0cw__"
+          alt="Help Illustration">
+      </div>
+    </div>
+
+    <div class="help-container">
+      <div id="helpFaqList">
+        <div class="help-faq-item">
+          <div class="help-question">Why choose us?</div>
+          <div class="help-answer">
+            We are renowned for providing high-quality services in various areas, specializing in MS (Mild Steel) and SS
+            (Stainless Steel) fabrication and erection work.
+          </div>
+        </div>
+
+        <div class="help-faq-item">
+          <div class="help-question">What services do we offer?</div>
+          <div class="help-answer">
+            Warehouse Sheds, PEB Sheds, Dairy Sheds, Industrial Stairs, and Construction Site facilities.
+          </div>
+        </div>
+
+        <div class="help-faq-item">
+          <div class="help-question">What is a Pre-engineered Building (PEB)?</div>
+          <div class="help-answer">
+            PEBs are buildings manufactured in factories using steel and assembled on-site. They provide large
+            column-free areas ideal for various industries.
+          </div>
+        </div>
+
+        <div class="help-faq-item">
+          <div class="help-question">What types of industrial stairs do we offer?</div>
+          <div class="help-answer">
+            We offer Straight Stairs, L-shaped, U-shaped, Spiral, Circular, Curved, Ladder, Split, Space-Saving,
+            Floating, and Storage Staircases.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="total" id="contact us">
+    <!-- Contact Information (Now at the top) -->
+    <section class="contact-info">
+      <h3 class="contact-heading">Contact Information</h3>
+      <ul class="contact-list">
+        <li>
+          <strong>📍 Address:</strong> Plot No. 37C, Sector C, 40 Block, Industrial Area, Mandideep, Bhopal, Madhya
+          Pradesh 462046
+        </li>
+        <li>
+          <strong>📞 Phone:</strong>
+          <a href="tel:‪+919753448117‬" class="contact-link">
+            ‪+91 97534 48117‬
+          </a>
+        </li>
+        <li>
+          <strong>✉ Email:</strong>
+          <a href="mailto:dhakad.engineering@gmail.com" class="contact-link">
+            dhakad.engineering@gmail.com
+          </a>
+        </li>
+        <li>
+          <strong>🌐 Website:</strong>
+          <a href="https://dhakadengineeringservices.com" target="_blank" rel="noopener noreferrer"
+            class="contact-link">
+            dhakadengineeringservices.com
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <div class="contact-section">
+      <div class="location-title">Our Location</div>
+      <div class="grid-container1">
+        <div class="map-container">
+          <iframe title="Dhakad Engineering Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3670.1193131763966!2d77.53035907445636!3d23.092727779124715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c475265a836c1%3A0x816245ef0523d4be!2sDHAKAD%20ENGINEERING%20SERVICES!5e0!3m2!1sen!2sin!4v1744733918501!5m2!1sen!2sin"
+            allowFullScreen="" loading="lazy" class="map-iframe"></iframe>
+        </div>
+
+        <div class="form-container">
+          <h2 class="form-title">Send an Enquiry</h2>
+          <form id="contactForm" class="form-content">
+            <div class="input-group">
+              <input type="text" id="full-name" name="name" placeholder="Full Name" class="form-input" required />
+            </div>
+
+            <div class="input-group">
+              <input type="email" id="email" name="email" placeholder="Email-Address" class="form-input" required />
+            </div>
+
+            <div class="input-group">
+              <input type="tel" id="phone" name="phone" placeholder="Phone Number" class="form-input" required />
+            </div>
+
+            <div class="input-group">
+              <textarea id="message" name="message" placeholder="Message" class="form-textarea" required></textarea>
+            </div>
+
+            <div class="text-center">
+              <button type="submit" class="form-submit">
+                Submit Enquiry
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-grid1">
+        <div>
+          <h2 class="footer-heading">Dhakad Engineering Services</h2>
+          <p class="footer-text">
+            Top-notch engineering and construction services with quality and safety.
+          </p>
+          <p class="footer-text">📍 123 Industrial Road, Bhopal</p>
+          <p class="footer-text">📞 ‪+91 98765 43210‬</p>
+          <p class="footer-text">📧 info@dhakadengineeringservices.com</p>
+        </div>
+
+        <div>
+          <h3 class="footer-subheading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="http://127.0.0.1:3000/DHAKADWEBSITE.HTML/index.html" class="footer-link">Home</a></li>
+            <li><a href="http://127.0.0.1:3000/DHAKADWEBSITE.HTML/aboutus.html" class="footer-link">About Us</a>
+            </li>
+            <li><a href="index.html#our services"
+                class="footer-link">Services</a></li>
+            <li><a href="#" class="footer-link">Projects</a></li>
+
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-subheading">Subscribe</h3>
+          <p class="footer-text">Stay updated with our latest projects.</p>
+          <form class="footer-form" id="subscribeForm">
+            <input type="email" placeholder="Your email" class="footer-input" required />
+            <button class="footer-button" type="submit">
+              Subscribe
+            </button>
+          </form>
+        </div>
+
+        <div>
+          <h3 class="footer-subheading">Follow Us</h3>
+          <p class="footer-text">🌐 Facebook | Instagram | LinkedIn</p>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        &copy; <span id="current-year"></span> Dhakad Engineering Services. All rights reserved.
+      </div>
+    </footer>
+  </section>
+  <script>
+
+    document.querySelectorAll('nav ul li a').forEach(link => {
+      link.addEventListener('click', function (e) {
+        const href = link.getAttribute('href');
+
+        // If it's an external link or a full URL (e.g., starts with http)
+        if (href.startsWith('http') || href.endsWith('.html')) {
+          // Let the link go through, then uncheck after delay
+          setTimeout(() => {
+            document.getElementById('check').checked = false;
+          }, 300); // Slight delay to allow page transition
+        } else {
+          // For anchor links or in-page navigation
+          document.getElementById('check').checked = false;
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

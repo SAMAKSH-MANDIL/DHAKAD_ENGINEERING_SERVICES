@@ -1,0 +1,2412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DHAKAD ENGINEERING SERVICES</title>
+  <link rel="shortcut icon" href="../DHAKADWEBSITE.HTML/media/logo dhakad.jpg.jpeg" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Road+Rage&family=Manrope:wght@200..800&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 60px;
+      height: 60px;
+      background-color: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+      z-index: 1000;
+      transition: all 0.3s ease;
+    }
+
+    .whatsapp-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .whatsapp-btn img {
+      width: 35px;
+      height: 35px;
+    }
+
+
+    @media(max-width:400px) {
+      .whatsapp-btn {
+        position: fixed;
+        bottom: 10px;
+        right: 10px;
+        width: 60px;
+        height: 60px;
+      }
+
+      .whatsapp-btn img {
+        width: 70px;
+        height: 70px;
+      }
+    }
+
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f9f9f9;
+      font-family: 'Segoe UI', sans-serif;
+      min-height: 100vh;
+      width: 100vw;
+      background: url('/DHAKADWEBSITE.HTML/bg1.jpg') no-repeat center center/cover;
+
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    body,
+    html {
+      width: 100%;
+      height: 100%;
+
+    }
+
+    nav {
+      width: 100%;
+      height: 80px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      background: white;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: white;
+      /* or semi-transparent like rgba(255, 255, 255, 0.9) */
+      z-index: 1000;
+      /* stay on top of other elements */
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      /* optional */
+    }
+
+    /* Give the main content a top margin to avoid hiding under the navbar */
+    main {
+      margin-top: 60px;
+      /* adjust to match navbar height */
+    }
+
+    .logo-img {
+      height: 40px;
+      vertical-align: middle;
+      margin-right: 10px;
+    }
+
+
+
+    label.logo {
+      font-size: 30px;
+      color: #1c92d2;
+      margin: 50px;
+      line-height: 80px;
+    }
+
+    nav ul {
+      float: right;
+      list-style-type: none;
+      margin-right: 40px;
+
+    }
+
+    nav ul li {
+      display: inline-block;
+      line-height: 80px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #1c92d2;
+      font-size: 20px;
+      text-transform: capitalize;
+      padding: 8px 20px;
+
+    }
+
+    .active {
+      background-color: #1c92d2;
+      border-radius: 15px;
+      color: white;
+
+    }
+
+    nav ul li a {
+
+      position: relative;
+    }
+
+    /* Underline hover animation */
+    nav ul li a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 2px;
+      width: 0%;
+      background-color: #1a525e;
+      transition: width 0.4s ease;
+      margin-left: 10px;
+    }
+
+    nav ul li a:hover::after {
+      width: 80%;
+
+    }
+
+    a.active :hover {
+      color: white;
+      border-radius: 15px;
+      background-color: #00C19C;
+      transition: 0.3s;
+    }
+
+
+    #checkbtn {
+      float: right;
+      line-height: 80px;
+      margin-right: 10px;
+      font-size: 30px;
+      color: black;
+      display: none;
+
+    }
+
+    #check:checked~ul {
+      left: 0;
+    }
+
+    #check:checked~ul .active {
+      margin-right: 0px;
+    }
+
+    #check {
+      display: none;
+    }
+
+
+
+
+    @media(max-width:600px) {
+      label.logo {
+        font-size: 17px;
+        margin: 8px 20px;
+      }
+
+      .logo-img {
+        width: 30px;
+        vertical-align: middle;
+        margin-right: 5px;
+        margin-left: 0px;
+      }
+    }
+
+    nav {
+      width: 100%;
+      height: 80px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      background: white;
+    }
+
+    @media(max-width:1300px) {
+      #checkbtn {
+        display: block;
+      }
+
+      nav ul {
+        width: 100%;
+        height: 100vh;
+        background-color: white;
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        transition: 0.5s;
+        z-index: 1000;
+        flex-direction: column;
+
+      }
+
+
+      #check:checked~ul {
+        left: 0;
+      }
+
+      nav ul li {
+        display: block;
+        text-align: center;
+        line-height: 50px;
+        margin: 15px 0;
+      }
+
+      nav ul li a.active {
+        color: white;
+        border-radius: 50px;
+        background-color: #1c92d2;
+        padding: px;
+
+      }
+
+    }
+
+
+
+    /* heropage */
+
+    .hero {
+      min-height: 100vh;
+      width: 100VW;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+
+    }
+
+    .hero h1 {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 70px;
+      color: white;
+      animation: slideFromTop 1s ease-out forwards;
+      opacity: 0;
+      margin-top: 40px;
+    }
+
+    .hero p {
+      font-family: 'manrope', cursive;
+      font-size: 32px;
+      color: white;
+      margin-top: 20px;
+      animation: slideFromTop 1s ease-out 0.3s forwards;
+      opacity: 0;
+    }
+
+    @keyframes slideFromTop {
+      0% {
+        transform: translateY(-60px);
+        opacity: 0;
+      }
+
+      100% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 100px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(to right, #207cca, #2894f7);
+      color: white;
+      padding: 15px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 4px 15px rgba(32, 124, 202, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(32, 124, 202, 0.4);
+    }
+
+    .btn-secondary {
+      border: 2px solid #1c92d2;
+      color: #1c92d2;
+      background: white;
+      padding: 15px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-3px);
+    }
+
+
+
+    /* aboutus */
+
+
+    /* About Us Section */
+
+    .about-us {
+      margin-top: 120px;
+      text-align: center;
+    }
+
+
+    .about-us h1 {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 60px;
+      margin-top: 70px;
+      color: black;
+      opacity: 1;
+      transform: translateY(-60px);
+      transition: opacity 1s ease-out, transform 1s ease-out;
+      display: inline-block;
+    }
+
+    .about-us h1::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 2px;
+      width: 0%;
+      background-color: #18c8eb;
+      transition: width 0.4s ease;
+      margin-left: px;
+    }
+
+    .about-us h1:hover::after {
+      width: 100%;
+
+
+    }
+
+
+
+
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .page-container1 {
+      width: 100%;
+      max-width: 1500px;
+      margin: 0 auto;
+    }
+
+    .card1 {
+      width: 100%;
+      height: 700px;
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+    }
+
+    .card1:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .card-bg1 {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('../DHAKADWEBSITE.HTML/aboutus-page.png') center/cover no-repeat;
+      transition: transform 8s ease;
+    }
+
+    .card1:hover .card-bg1 {
+      transform: scale(1.1);
+    }
+
+    .pentagon-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 40, 60, 0.4);
+      clip-path: polygon(0 0, 35% 0, 40% 40%, 25% 70%, 0 100%);
+      z-index: 2;
+    }
+
+    .card-content1 {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      padding-left: 10%;
+      z-index: 3;
+    }
+
+    .content1 {
+      max-width: 500px;
+      text-align: left;
+      opacity: 0;
+      transform: translateX(-50px);
+      animation: fadeIn 1s forwards 0.6s;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .tagline {
+      font-family: 'Manrope', sans-serif;
+      font-size: 2rem;
+      font-style: italic;
+      font-weight: 400;
+      color: white;
+      line-height: 1.4;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+      position: relative;
+      display: inline-block;
+    }
+
+    .tagline::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -10px;
+      width: 0;
+      height: 3px;
+      background: #1c92d2;
+      transition: width 0.8s ease;
+    }
+
+    .card1:hover .tagline::after {
+      width: 100%;
+    }
+
+    .cta-button1 {
+      display: inline-block;
+      background-color: #1c92d2;
+      color: white;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 1.1rem;
+      font-weight: bold;
+      transition: all 0.3s;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-button1:hover {
+      background-color: #1a709e;
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .cta-button1::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.3), transparent);
+      transition: all 0.6s;
+    }
+
+    .cta-button1:hover::before {
+      left: 100%;
+    }
+
+
+    @media(max-width:600px) {
+      .about-us {
+        font-size: 50px;
+        margin: 0;
+      }
+    }
+
+
+    /* corevalue */
+
+    .values-section {
+      margin-top: 40px;
+      width: 100%;
+      padding: 80px 20px;
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .values-container {
+      max-width: 1200px;
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 50px;
+    }
+
+    .values-content {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .values-heading {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 60px;
+      color: black;
+      position: relative;
+      margin-bottom: 30px;
+      opacity: 1;
+      transform: translateX(-50px);
+    }
+
+    .values-heading::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 0;
+      height: 3px;
+      background: black;
+      animation: underlineGrow 1s forwards 0.5s;
+    }
+
+    .values-list {
+      list-style-type: disc;
+      padding-left: 20px;
+      font-family: 'Manrope', sans-serif;
+      font-size: 1.3rem;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      opacity: 1;
+      transform: translateX(-50px);
+    }
+
+    .values-list li {
+      line-height: 1.6;
+    }
+
+    .values-image-card {
+      flex: 1;
+      min-width: 300px;
+      max-width: 500px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .values-image-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    /* Animations */
+
+    @keyframes fadeInHeading {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes underlineGrow {
+      to {
+        width: 100%;
+      }
+    }
+
+    @keyframes moveLeftToRight {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    /* Animation classes triggered by Intersection Observer */
+    .values-heading.fade-in-heading {
+      animation: fadeInHeading 1s forwards;
+    }
+
+    .values-list.move-left-to-right {
+      animation: moveLeftToRight 1s forwards;
+    }
+
+    /* client */
+
+    .carousel-wrapper {
+      font-family: 'Manrope', sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #f5f5f5;
+      padding: 70px;
+      box-sizing: border-box;
+
+    }
+
+    .carousel-wrapper .carousel-title {
+      text-align: center;
+      color: black;
+      font-size: 75px;
+      letter-spacing: 2px;
+      margin-bottom: 100px;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+      font-family: 'Bebas Neue', sans-serif;
+    }
+
+    .carousel-wrapper .carousel-container {
+      position: relative;
+      width: 100%;
+      max-width: 1200px;
+      height: 350px;
+      perspective: 1000px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .carousel-wrapper .carousel {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+    }
+
+    .carousel-wrapper .carousel-item {
+      position: absolute;
+      width: 60%;
+      max-width: 300px;
+      height: 350px;
+      left: 0;
+      right: 0;
+      margin: auto;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      transition: all 0.2s ease;
+      opacity: 0.7;
+      cursor: pointer;
+      background-color: white;
+    }
+
+    .carousel-wrapper .carousel-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .carousel-wrapper .carousel-text {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      padding: 20px;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
+      color: white;
+      transform: translateY(100%);
+      transition: transform 0.35s ease;
+      font-family: 'Manrope', sans-serif;
+    }
+
+    .carousel-wrapper .carousel-text h3 {
+      font-size: 1.2rem;
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+
+    .carousel-wrapper .carousel-item.active {
+      z-index: 10;
+      opacity: 1;
+      transform: translateX(0) scale(1);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    }
+
+    .carousel-wrapper .carousel-item.active:hover img {
+      transform: scale(1.1);
+    }
+
+    .carousel-wrapper .carousel-item.active:hover .carousel-text,
+    .carousel-wrapper .carousel-item.active .carousel-text {
+      transform: translateY(0);
+    }
+
+    /* .carousel-wrapper .carousel-item.prev-2 {
+      transform: translateX(-85%) scale(0.85);
+      z-index: 5;
+      opacity: 0.6;
+    } */
+
+    .carousel-wrapper .carousel-item.prev-1 {
+      transform: translateX(-45%) scale(0.9);
+      z-index: 6;
+      opacity: 0.7;
+    }
+
+    .carousel-wrapper .carousel-item.next-1 {
+      transform: translateX(45%) scale(0.9);
+      z-index: 6;
+      opacity: 0.7;
+    }
+
+    /* 
+    .carousel-wrapper .carousel-item.next-2 {
+      transform: translateX(85%) scale(0.85);
+      z-index: 5;
+      opacity: 0.6;
+    } */
+
+    .carousel-wrapper .navigation-dots {
+      position: absolute;
+      bottom: -50px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .carousel-wrapper .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: rgb(172, 154, 232);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .carousel-wrapper .dot.active {
+      background-color: rgb(49, 8, 114);
+      transform: scale(1.2);
+    }
+
+    .carousel-wrapper .side-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(255, 255, 255, 0.3);
+      color: black;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 24px;
+      cursor: pointer;
+      z-index: 20;
+      border: none;
+      backdrop-filter: blur(5px);
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .carousel-wrapper .side-nav-btn:hover {
+      background-color: white;
+      color: white;
+      transform: translateY(-50%) scale(1.1);
+    }
+
+    .carousel-wrapper .side-nav-btn.prev {
+      left: 30px;
+    }
+
+    .carousel-wrapper .side-nav-btn.next {
+      right: 30px;
+    }
+
+    .carousel-wrapper .arrow {
+      border: solid black;
+      border-width: 0 3px 3px 0;
+      display: inline-block;
+      padding: 6px;
+    }
+
+    .carousel-wrapper .arrow-left {
+      transform: rotate(135deg);
+    }
+
+    .carousel-wrapper .arrow-right {
+      transform: rotate(-45deg);
+    }
+
+
+
+
+    /* our services */
+
+
+
+    .main-container {
+      margin-top: 40px;
+      margin-left: 60px;
+      margin-right: 60px;
+      margin-bottom: 0px;
+      background: linear-gradient(to right, #24A1DE, #96c9e2);
+      border-radius: 40px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+    }
+
+    h2 {
+      width: 100%;
+      font-size: 60px;
+      margin-bottom: 50px;
+      font-family: 'Bebas Neue', cursive;
+      color: rgb(51, 46, 46);
+      padding-top: 20px;
+    }
+
+    h2:hover {
+      transform: scale(1.25);
+      transition: transform 0.6s ease-in-out;
+    }
+
+    header h2::before {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 40%;
+      width: 0%;
+      height: 3px;
+      transition: all .5s;
+    }
+
+    header h2:hover::before {
+      width: 20%;
+      background-image: linear-gradient( #ffffff 0%, #ffffff 46%,
+          #ffffff 100%);
+      color: transparent;
+    }
+
+    .text {
+      width: 100%;
+      font-size: 25px;
+      font-style: italic;
+      font-family: 'Manrope', sans-serif;
+      color: rgb(70, 69, 69);
+      padding-left: 40px;
+      padding-right: 40px;
+      margin-top: 5px;
+    }
+
+    body {
+      font-family: "urbanist", sans-serif;
+      font-size: 1rem;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      overflow-x: scroll;
+      overflow: auto;
+    }
+
+    .container::-webkit-scrollbar {
+      overflow: hidden;
+    }
+
+    .cards {
+      display: flex;
+      margin-top: 30px;
+      animation: slide-left 30s linear infinite;
+    }
+
+    @keyframes slide-left {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .img-box img {
+      justify-content: center;
+      width: 250px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .card {
+      border-radius: 10px;
+      box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.7);
+      cursor: pointer;
+      transition: 0.2s;
+      position: relative;
+      margin-left: 50px;
+      animation: slider 20s linear infinite;
+      width: calc(250px * 11);
+    }
+
+    .container:hover .card {
+      animation-play-state: paused;
+    }
+
+    @keyframes slider {
+
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(calc(-250px * 10));
+
+      }
+    }
+
+    .card-content {
+      position: absolute;
+      background-color: rgba(0 0 0/50%);
+      bottom: 0;
+      color: #fff;
+      height: 40%;
+      padding: 2.2rem 0;
+      overflow: hidden;
+      transition: 0.7s;
+      border-radius: 10px;
+      width: 100%;
+    }
+
+    .card-content h1 {
+      font-weight: 600;
+      text-transform: capitalize;
+      text-align: center;
+      font-family: sans-serif;
+    }
+
+    .card-content p {
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.5rem;
+      padding-top: 46px;
+      text-align: center;
+      font-family: sans-serif;
+      font-style: italic;
+      transition: background-size 0.5 ease;
+    }
+
+    .card-content:hover {
+      height: 100%;
+      transition: 0.7s;
+      width: 100%;
+    }
+
+    .project-page {
+      text-align: center;
+    }
+
+    .project-page>button {
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      border: none;
+      background-color: rgb(11, 45, 65);
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .contactus-page>button {
+      background-color: rgb(0, 195, 255);
+      border-radius: 10px;
+      text-align: center;
+      margin: 10px;
+      padding: 10px;
+      border: none;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .contactus-page {
+      text-align: center;
+    }
+
+
+    a {
+      text-decoration: none;
+      color: white;
+      font-family: 'Manrope', sans-serif;
+    }
+
+    button:hover {
+      transform: scale(1.2);
+    }
+
+    @media screen and (max-width: 768px) {
+      h2 {
+        font-size: 45px;
+      }
+
+      .text {
+        font-size: 20px;
+        margin-top: 0px;
+      }
+
+      .main-container {
+        margin-left: 40px;
+        margin-right: 40px;
+        margin-bottom: 40px;
+      }
+
+    }
+
+    @media screen and (max-width: 768px) {
+      .main-container {
+        margin-left: 20px;
+        margin-right: 20px;
+        margin-bottom: 20px;
+      }
+    }
+
+
+    /* faq */
+
+    .help-section-wrapper {
+      margin-top: 50px;
+      background: #f2fcfe;
+      padding: 0 20px;
+      padding-bottom: 20px;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .help-hero-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg, #e2f0ff 0%, #ffffff 100%);
+      padding: 40px 60px;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+
+    .help-hero-content {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .help-hero-content h2 {
+      font-size: 36px;
+      color: #1c1c1c;
+      margin-bottom: 10px;
+    }
+
+    #helpSearchBar {
+      padding: 12px 20px;
+      border-radius: 10px;
+      border: 2px solid #1c92d2;
+      width: 100%;
+      max-width: 400px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .help-illustration {
+      position: relative;
+      margin-left: 40px;
+    }
+
+    .help-illustration img {
+      max-width: 320px;
+      height: auto;
+      border-radius: 20px;
+      filter: drop-shadow(0 0 25px rgba(226, 240, 255, 0.8));
+      backdrop-filter: blur(4px);
+    }
+
+    .help-container {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 700px;
+      margin: 40px auto 60px auto;
+    }
+
+    #helpFaqList {
+      margin-top: 30px;
+    }
+
+    .help-faq-item {
+      border-bottom: 1px solid #ddd;
+      margin-bottom: 10px;
+    }
+
+    .help-question {
+      font-size: 18px;
+      font-weight: bold;
+      padding: 12px 20px;
+      background: #f2fcfe;
+      color: #1c92d2;
+      cursor: pointer;
+      border-left: 4px solid #1c92d2;
+      border-radius: 6px;
+    }
+
+    .help-answer {
+      padding: 12px 20px;
+      display: none;
+      text-align: left;
+      color: #333;
+      background: #ffffff;
+    }
+
+    .help-question:hover {
+      transition: 0.5s;
+      box-shadow: 2px 2px 8px #1c92d2;
+    }
+
+    .values-section {
+      margin-top: 40px;
+      width: 100%;
+      padding: 80px 20px;
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .values-container {
+      max-width: 1400px;
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 50px;
+    }
+
+    .values-content {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .values-heading {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 4rem;
+      color: black;
+      position: relative;
+      margin-bottom: 30px;
+      opacity: 0;
+      transform: translateX(-50px);
+    }
+
+    .values-heading::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 0;
+      height: 3px;
+      background: black;
+      animation: underlineGrow 1s forwards 0.5s;
+    }
+
+    .values-list {
+      list-style-type: disc;
+      padding-left: 20px;
+      font-family: 'Manrope', sans-serif;
+      font-size: 1.3rem;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      opacity: 0;
+      transform: translateX(-50px);
+    }
+
+    .values-list li {
+      line-height: 1.6;
+    }
+
+    .values-image-card {
+      flex: 1;
+      min-width: 300px;
+      max-width: 500px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .values-image-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    /* Animations */
+    @keyframes fadeInHeading {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes underlineGrow {
+      to {
+        width: 100%;
+      }
+    }
+
+    @keyframes moveLeftToRight {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    /* Animation classes triggered by Intersection Observer */
+    .values-heading.fade-in-heading {
+      animation: fadeInHeading 1s forwards;
+    }
+
+    .values-list.move-left-to-right {
+      animation: moveLeftToRight 1s forwards;
+    }
+
+    .total body {
+      margin: 0;
+      padding: 0;
+      color: #1f2937;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .contact-info {
+      margin-bottom: 2rem;
+    }
+
+    /* Contact Information Styles */
+    .contact-info {
+      background-color: white;
+      padding: 2rem 1.5rem;
+      max-width: 72rem;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 768px) {
+      .contact-info {
+        padding: 3rem;
+      }
+
+    }
+
+
+    .contact-heading {
+      font-size: 1.875rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      color: #7e22ce;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      font-size: 1.125rem;
+    }
+
+    .contact-link {
+      color: #2563eb;
+      transition: all 0.2s;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+      color: #1e40af;
+    }
+
+    /* Contact Section Styles */
+    .contact-section {
+      background: linear-gradient(to bottom right, white, #3b82f6, #e9d5ff);
+      min-height: 100vh;
+      padding: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .contact-section {
+        padding: 3rem;
+      }
+    }
+
+    .location-title {
+      font-weight: bold;
+      margin-bottom: 1.25rem;
+      font-size: 1.875rem;
+    }
+
+    .grid-container {
+      max-width: 80rem;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    @media (min-width: 768px) {
+      .grid-container {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .map-container {
+      width: 100%;
+      height: 545px;
+      border-radius: 1.5rem;
+      overflow: hidden;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      border: 1px solid #e5e7eb;
+    }
+
+    .map-iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .form-container {
+      background-color: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(10px);
+      border-radius: 1.5rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+      padding: 2rem;
+      height: 545px;
+    }
+
+    .form-title {
+      font-size: 1.875rem;
+      font-weight: bold;
+      text-align: center;
+      color: white;
+      margin-bottom: 1.5rem;
+    }
+
+    .form-content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .input-group {
+      position: relative;
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      padding: 1rem;
+      border-radius: 0.375rem;
+      font-size: 0.875rem;
+      color: #111827;
+      border: 1px solid #d1d5db;
+      outline: none;
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: #2563eb;
+    }
+
+    .form-textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .form-submit {
+      background: linear-gradient(to right, white, #3b82f6, #9333ea);
+      color: white;
+      font-weight: 600;
+      padding: 0.75rem 1.5rem;
+      border-radius: 9999px;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s;
+      border: none;
+      cursor: pointer;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .form-submit:hover {
+      transform: scale(1.05);
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    /* Footer Styles */
+    .site-footer {
+      background-color: #111827;
+      color: white;
+      padding: 2.5rem 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .site-footer {
+        padding: 2.5rem 5rem;
+      }
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .footer-heading {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #1c92d2;
+    }
+
+    .footer-subheading {
+      font-size: 1.125rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .footer-text {
+      font-size: 0.875rem;
+      margin-bottom: 1rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.875rem;
+    }
+
+    .footer-link {
+      color: white;
+      transition: all 0.2s;
+    }
+
+    .footer-link:hover {
+      text-decoration: underline;
+    }
+
+    .footer-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .footer-input {
+      padding: 0.5rem;
+      border-radius: 0.25rem;
+      color: black;
+      border: none;
+      outline: none;
+    }
+
+    .footer-button {
+      background-color: #2563eb;
+      border-radius: 0.25rem;
+      padding: 0.5rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      border: none;
+      cursor: pointer;
+      color: white;
+      transition: all 0.2s;
+    }
+
+    .footer-button:hover {
+      background-color: #1d4ed8;
+    }
+
+    .footer-copyright {
+      text-align: center;
+      font-size: 0.875rem;
+      margin-top: 2.5rem;
+      border-top: 1px solid #374151;
+      padding-top: 1.5rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .values-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .values-content,
+      .values-image-card {
+        transform: none !important;
+        animation: none !important;
+        opacity: 1 !important;
+      }
+    }
+
+
+    /* responsive */
+    @media (max-width: 790px) {
+      .cta-buttons {
+        margin-bottom: 50px;
+      }
+
+      .hero {
+        min-height: 90vh;
+      }
+
+      .values-section {
+        padding: 15px;
+      }
+
+    }
+
+    @media (max-width: 500px) {
+      .about-us {
+        margin-top: 10px;
+      }
+
+      .carousel-title h1 {
+        font-size: 45px;
+
+      }
+
+      .about-us {
+        margin-top: 20px;
+        font-size: 45px;
+      }
+
+      .about-us h1 {
+        font-size: 50px;
+      }
+
+      .values-heading {
+        font-size: 45px;
+      }
+
+      .carousel-wrapper {
+        padding: 40px;
+        min-height: 30vh;
+      }
+
+      .carousel-title h1 {
+        font-size: 45px;
+
+
+      }
+
+      .carousel-wrapper .carousel-title {
+        margin-bottom: 30px;
+        font-size: 45px;
+      }
+
+      .carousel-wrapper .navigation-dots {
+        bottom: -30px;
+      }
+
+
+
+    }
+
+    @media (max-width: 400px) {
+      .about-us h1 {
+        margin-top: 150px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .about-us h1 {
+        margin-top: 150px;
+      }
+      
+
+    }
+  
+  </style>
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav>
+    <input type="checkbox" id="check" name="" value="">
+    <label for="check" id="checkbtn"><i class="fa-solid fa-bars"></i></label>
+    <label class="logo">
+      <img src="/DHAKADWEBSITE.HTML/logo dhakad.jpg.jpeg" alt="Logo" class="logo-img">DHAKAD ENGINEERING
+      SERVICES</label>
+
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="aboutus.html">About Us</a></li>
+      <li><a href="#our services">Our Services</a></li>
+      <li><a href="ourproject_bento.html">Projects</a></li>
+      <li><a class="active" href="#contact us">Contact Us</a></li>
+    </ul>
+  </nav>
+  <!-- heropage -->
+  <section class="hero">
+
+    <h1>ENGINEERING EXCELLENCE REDEFINED</h1>
+    <p>We build the future with steel, precision, and vision.</p>
+
+    <div class="cta-buttons">
+      <a href="#contact us" class="btn-primary">CONTACT US</a>
+      <a href="http://127.0.0.1:3000/DHAKADWEBSITE.HTML/ourproject_bento.html" class="btn-secondary">OUR
+        PROJECTS</a>
+    </div>
+  </section>
+  <a href="https://wa.me/+919753448117" class="whatsapp-btn" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Chat">
+  </a>
+
+
+
+  <!-- aboutus -->
+
+  <section class="about-us" id="About">
+    <h1>ABOUT US</h1>
+  </section>
+
+  <div class="page-container1">
+    <!-- Animated Card -->
+    <div class="card1">
+      <div class="card-bg1"></div>
+      <div class="pentagon-overlay"></div>
+      <div class="card-content1">
+        <div class="content1">
+          <h2 class="tagline">
+            Built for Industry. Backed by Engineering. Driven by a Vision of Structural Excellence.
+          </h2>
+          <a href="http://127.0.0.1:3000/DHAKADWEBSITE.HTML/aboutus.html" class="cta-button1">Learn
+            More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="values-section">
+    <div class="values-container">
+      <div class="values-content">
+        <h2 class="values-heading">Our Values</h2>
+        <ul class="values-list">
+          <li>Integrity in every project</li>
+          <li>Commitment to excellence</li>
+          <li>Customer-centric approach</li>
+          <li>Innovation and adaptability</li>
+        </ul>
+      </div>
+      <div class="values-image-card">
+        <img src="/DHAKADWEBSITE.HTML/core value.jpeg" alt="Our Values Image">
+      </div>
+    </div>
+  </section>
+
+  <!-- client -->
+
+  <div class="carousel-wrapper">
+    <h1 class="carousel-title">Our Clients</h1>
+
+    <div class="carousel-container">
+      <div class="carousel">
+        <div class="carousel-item active">
+          <img src="\DHAKADWEBSITE.HTML\a1.jpeg" alt="Image 1">
+          <div class="carousel-text">
+            <h3>NTPC Limited Raigarh</h3>
+          </div>
+        </div>
+        <div class="carousel-item next-1">
+          <img src="\DHAKADWEBSITE.HTML\\a2.jpeg" alt="Image 2">
+          <div class="carousel-text">
+            <h3>DRDO DBRL Ramgarh</h3>
+          </div>
+        </div>
+        <div class="carousel-item next-2">
+          <img src="\DHAKADWEBSITE.HTML\a3.jpeg" alt="Image 3">
+          <div class="carousel-text">
+            <h3>Trident Group Budhni</h3>
+          </div>
+        </div>
+        <div class="carousel-item prev-1">
+          <img src="\DHAKADWEBSITE.HTML\a4.jpeg" alt="Image 4">
+          <div class="carousel-text">
+            <h3>Crompton Greeves</h3>
+          </div>
+        </div>
+        <div class="carousel-item prev-2">
+          <img src="\DHAKADWEBSITE.HTML\a5.jpeg" alt="Image 5">
+          <div class="carousel-text">
+            <h3>Vardhaman Yarns</h3>
+          </div>
+        </div>
+      </div>
+
+      <button class="side-nav-btn prev">
+        <i class="arrow arrow-left"></i>
+      </button>
+      <button class="side-nav-btn next">
+        <i class="arrow arrow-right"></i>
+      </button>
+
+      <div class="navigation-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- our services -->
+
+  <div class="main-container" id="our services">
+    <header class="section">
+      <h2>our services</h2>
+      <p class="text">
+        We design and build durable, cost-effective warehouse sheds tailored to industrial needs, combining
+        functionality with modern engineering.
+      </p>
+    </header>
+    <section class="container ">
+
+      <div class="cards grid ">
+
+        <div class="card">
+          <div class="img-box column">
+            <img src="\media1\warehouse shed.jpg" alt="Warehouse Shed">
+          </div>
+          <div class="card-content">
+            <h1 class="card-heading">Warehouse Shed</h1>
+            <p class="card-text">
+              Manufacturing high-quality,weather-resistant warehouse sheds using the finest quality raw
+              materials.
+            </p>
+            <div class="contactus-page">
+              <button><a href="#contact us">Contact us </a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="card">
+          <div class="img-box">
+            <img src="\media1\factory building shed.jpg" alt="Factory Building Shed">
+          </div>
+          <div class="card-content">
+            <h1 class="card-heading">Factory Building Shed</h1>
+            <p class="card-text">
+              Engaged in providing factory building shed,ensuring robust construction and durability.
+            </p>
+            <div class="contactus-page">
+              <button><a href="#contact us">Contact us </a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="card">
+          <div class="img-box">
+            <img src="\media1\interoir.jpeg" alt="Interior & Exterior Work">
+          </div>
+          <div class="card-content">
+            <h1 class="card-heading">Interior & Exterior Work</h1>
+            <p class="card-text">
+              Wrought iron,screen panels,safety fences,gates,house accessories,sun
+              shade,poles,and window work.
+            </p>
+            <div class="contactus-page">
+              <button><a href="#contact us">Contact us </a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="card">
+          <div class="img-box">
+            <img src="\media1\dairy shed.webp" alt="Dairy Shed">
+          </div>
+          <div class="card-content">
+            <h1 class="card-heading">Dairy Shed</h1>
+            <p class="card-text">
+              Simple housing for agricultural animal to protect them from extreme weather conditions.
+            </p>
+            <div class="contactus-page">
+              <button><a href="#contact us">Contact us </a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="card">
+          <div class="img-box">
+            <img src="\media1\PEB shed.jpg" alt="PEB Shed">
+          </div>
+          <div class="card-content">
+            <h1 class="card-heading">PEB Shed</h1>
+            <p class="card-text">
+              Pre-engineered building providing large column free areas,saving steel,and reducing cost.
+            </p>
+            <div class="contactus-page">
+              <button><a href="#contact us">Contact us </a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="card">
+          <div class="img-box">
+            <img src="\media1\maintenance.jpg" alt="General Fabrication and Maintenance">
+          </div>
+          <div class="card-content">
+            <h1 class="card-heading">General Fabrication and Maintenance</h1>
+            <p class="card-text">
+              Factory general fabrication and maintenance services using the best quality tools and
+              techniques.
+            </p>
+            <div class="contactus-page">
+              <button><a href="#contact us">Contact us </a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="card">
+          <div class="img-box">
+            <img src="\media1\sheet and metal.jpg" alt="Sheet-Metal Fabrication">
+          </div>
+          <div class="card-content">
+            <h1 class="card-heading">Sheet-Metal Fabrication</h1>
+            <p class="card-text">
+              SS and MS fabrication work,<br> welding,cutting,folding,bending,<br>galvanizing,and powder
+              coating.
+            </p>
+            <div class="contactus-page">
+              <button><a href="#contact us">Contact us </a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="card">
+          <div class="img-box">
+            <img src="\media1\industrial workshop shed.avif" alt="Industrial workshop Shed">
+          </div>
+          <div class="card-content">
+            <h1 class="card-heading">Industrial workshop Shed</h1>
+            <p class="card-text">
+              Providing industrial workshop shed with high quality and compliance with industry standards.
+            </p>
+            <div class="contactus-page">
+              <button><a href="#contact us">Contact us </a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="card">
+          <div class="img-box">
+            <img src="\media1\furniture.jpg" alt="Furnitur">
+          </div>
+          <div class="card-content">
+            <h1 class="card-heading">Furniture</h1>
+            <p class="card-text">
+              Providing seats,benches,screens,bins and planters.
+            </p>
+            <div class="contactus-page">
+              <button><a href="#contact us">Contact us </a></button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="card">
+          <div class="img-box">
+            <img src="\media1\car parking shed.jpg" alt="car parking shed">
+          </div>
+          <div class="card-content">
+            <h1 class="card-heading">Car Parking Shed</h1>
+            <p class="card-text">
+              Easy to install car parking sheds, including industrial,green,Aluminum, and open Car Parking
+              sheds.
+            </p>
+            <div class="contactus-page">
+              <button><a href="#contact us">Contact us </a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="project-page">
+      <button><a href="http://127.0.0.1:3000/DHAKADWEBSITE.HTML/ourproject_bento.html">See Our Projects</a></button>
+
+    </div>
+
+
+
+  </div>
+
+  <section class="help-section-wrapper">
+    <div class="help-hero-section">
+      <div class="help-hero-content">
+        <h2>HOW CAN WE HELP YOU?</h2>
+        <input type="text" id="helpSearchBar" placeholder="Describe Your Issue...">
+      </div>
+      <div class="help-illustration">
+        <img width="250px"
+          src="https://media-hosting.imagekit.io/26cf06deda314147/WhatsApp_Image_2025-04-15_at_19.52.09_3c74684a-removebg-preview.png?Expires=1839390032&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=BGWRSP59YfNxwvO17JsfE-DUPJW8jWgEKPpeYQ51h5kVKKN3kFW7lpyWArMNNEKrVpAG7fDZKntEYoAi~HZS4bmbjYftg0JEZ1oUvGo~CMNNz5y3ErTzEg-gjPqtjwNQ72kUqNDQBmMHWNP0venmmQvalTsPnK1KII1VY5F1cdMPON~0IGRNklb4nQcCpvLZVan8iCg44BSNfZ89JO7BCcAWX-TyQJ-W6ZUDRpv9ULXgi5lYk7djK5iyQ041eFK1sP~ez4Da7xc9xpdShchddjO6F8OpYHzQXlDa0hs7nVJQ8m80tXr5roflshwjVeqxBtJDsQODdAn1dDFEQCd0cw__"
+          alt="Help Illustration">
+      </div>
+    </div>
+
+    <div class="help-container">
+      <div id="helpFaqList">
+        <div class="help-faq-item">
+          <div class="help-question">Why choose us?</div>
+          <div class="help-answer">
+            We are renowned for providing high-quality services in various areas, specializing in MS (Mild Steel) and SS
+            (Stainless Steel) fabrication and erection work.
+          </div>
+        </div>
+
+        <div class="help-faq-item">
+          <div class="help-question">What services do we offer?</div>
+          <div class="help-answer">
+            Warehouse Sheds, PEB Sheds, Dairy Sheds, Industrial Stairs, and Construction Site facilities.
+          </div>
+        </div>
+
+        <div class="help-faq-item">
+          <div class="help-question">What is a Pre-engineered Building (PEB)?</div>
+          <div class="help-answer">
+            PEBs are buildings manufactured in factories using steel and assembled on-site. They provide large
+            column-free areas ideal for various industries.
+          </div>
+        </div>
+
+        <div class="help-faq-item">
+          <div class="help-question">What types of industrial stairs do we offer?</div>
+          <div class="help-answer">
+            We offer Straight Stairs, L-shaped, U-shaped, Spiral, Circular, Curved, Ladder, Split, Space-Saving,
+            Floating, and Storage Staircases.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="total" id="contact us">
+    <!-- Contact Information (Now at the top) -->
+    <section class="contact-info">
+      <h3 class="contact-heading">Contact Information</h3>
+      <ul class="contact-list">
+        <li>
+          <strong>📍 Address:</strong> Plot No. 37C, Sector C, 40 Block, Industrial Area, Mandideep, Bhopal, Madhya
+          Pradesh 462046
+        </li>
+        <li>
+          <strong>📞 Phone:</strong>
+          <a href="tel:‪+919753448117‬" class="contact-link">
+            ‪+91 97534 48117‬
+          </a>
+        </li>
+        <li>
+          <strong>✉ Email:</strong>
+          <a href="mailto:dhakad.engineering@gmail.com" class="contact-link">
+            dhakad.engineering@gmail.com
+          </a>
+        </li>
+        <li>
+          <strong>🌐 Website:</strong>
+          <a href="https://dhakadengineeringservices.com" target="_blank" rel="noopener noreferrer"
+            class="contact-link">
+            dhakadengineeringservices.com
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <div class="contact-section">
+      <div class="location-title">Our Location</div>
+      <div class="grid-container">
+        <div class="map-container">
+          <iframe title="Dhakad Engineering Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3670.1193131763966!2d77.53035907445636!3d23.092727779124715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c475265a836c1%3A0x816245ef0523d4be!2sDHAKAD%20ENGINEERING%20SERVICES!5e0!3m2!1sen!2sin!4v1744733918501!5m2!1sen!2sin"
+            allowFullScreen="" loading="lazy" class="map-iframe"></iframe>
+        </div>
+
+        <div class="form-container">
+          <h2 class="form-title">Send an Enquiry</h2>
+          <form id="contactForm" class="form-content">
+            <div class="input-group">
+              <input type="text" id="full-name" name="name" placeholder="Full Name" class="form-input" required />
+            </div>
+
+            <div class="input-group">
+              <input type="email" id="email" name="email" placeholder="Email-Address" class="form-input" required />
+            </div>
+
+            <div class="input-group">
+              <input type="tel" id="phone" name="phone" placeholder="Phone Number" class="form-input" required />
+            </div>
+
+            <div class="input-group">
+              <textarea id="message" name="message" placeholder="Message" class="form-textarea" required></textarea>
+            </div>
+
+            <div class="text-center">
+              <button type="submit" class="form-submit">
+                Submit Enquiry
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-heading">Dhakad Engineering Services</h2>
+          <p class="footer-text">
+            Top-notch engineering and construction services with quality and safety.
+          </p>
+          <p class="footer-text">📍 123 Industrial Road, Bhopal</p>
+          <p class="footer-text">📞 ‪+91 98765 43210‬</p>
+          <p class="footer-text">📧 info@dhakadengineeringservices.com</p>
+        </div>
+
+        <div>
+          <h3 class="footer-subheading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="http://127.0.0.1:3000/DHAKADWEBSITE.HTML/index.html" class="footer-link">Home</a></li>
+            <li><a href="http://127.0.0.1:3000/DHAKADWEBSITE.HTML/aboutus.html" class="footer-link">About Us</a>
+            </li>
+            <li><a href="index.html#our services" class="footer-link">Services</a></li>
+            <li><a href="ourproject_bento.html" class="footer-link">Projects</a></li>
+
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-subheading">Subscribe</h3>
+          <p class="footer-text">Stay updated with our latest projects.</p>
+          <form class="footer-form" id="subscribeForm">
+            <input type="email" placeholder="Your email" class="footer-input" required />
+            <button class="footer-button" type="submit">
+              Subscribe
+            </button>
+          </form>
+        </div>
+
+        <div>
+          <h3 class="footer-subheading">Follow Us</h3>
+          <p class="footer-text">🌐 Facebook | Instagram | LinkedIn</p>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        &copy; <span id="current-year"></span> Dhakad Engineering Services. All rights reserved.
+      </div>
+    </footer>
+  </section>
+
+  <script>
+
+
+
+    document.querySelectorAll('nav ul li a').forEach(link => {
+      link.addEventListener('click', function (e) {
+        const href = link.getAttribute('href');
+
+        // If it's an external link or a full URL (e.g., starts with http)
+        if (href.startsWith('http') || href.endsWith('.html')) {
+          // Let the link go through, then uncheck after delay
+          setTimeout(() => {
+            document.getElementById('check').checked = false;
+          }, 300); // Slight delay to allow page transition
+        } else {
+          // For anchor links or in-page navigation
+          document.getElementById('check').checked = false;
+        }
+      });
+    });
+
+
+
+
+
+
+
+
+    // Detect when the hero section is in the viewport
+    const heroSection = document.querySelector('.hero');
+    const aboutUsSection = document.querySelector('.about-us');
+
+    window.addEventListener('scroll', () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      const heroTop = heroSection.getBoundingClientRect().top;
+      const aboutUsTop = aboutUsSection.getBoundingClientRect().top;
+
+      if (heroTop < triggerBottom) {
+        heroSection.classList.add('show');
+      } else {
+        heroSection.classList.remove('show');
+      }
+
+      if (aboutUsTop < triggerBottom) {
+        aboutUsSection.classList.add('show');
+      } else {
+        aboutUsSection.classList.remove('show');
+      }
+    });
+
+    const carousel = document.querySelector('.carousel-wrapper .carousel');
+    const items = document.querySelectorAll('.carousel-wrapper .carousel-item');
+    const nextBtn = document.querySelector('.carousel-wrapper .side-nav-btn.next');
+    const prevBtn = document.querySelector('.carousel-wrapper .side-nav-btn.prev');
+    const dots = document.querySelectorAll('.carousel-wrapper .dot');
+
+    let activeIndex = 0;
+    let autoSlideInterval;
+
+    function updateCarousel() {
+      items.forEach((item, index) => {
+        item.classList.remove('prev-2', 'prev-1', 'active', 'next-1', 'next-2');
+        if (index === activeIndex) {
+          item.classList.add('active');
+        } else if (index === (activeIndex - 1 + items.length) % items.length) {
+          item.classList.add('prev-1');
+        } else if (index === (activeIndex - 2 + items.length) % items.length) {
+          item.classList.add('prev-2');
+        } else if (index === (activeIndex + 1) % items.length) {
+          item.classList.add('next-1');
+        } else if (index === (activeIndex + 2) % items.length) {
+          item.classList.add('next-2');
+        }
+      });
+
+      dots.forEach(dot => dot.classList.remove('active'));
+      dots[activeIndex].classList.add('active');
+    }
+
+    function nextSlide() {
+      activeIndex = (activeIndex + 1) % items.length;
+      updateCarousel();
+    }
+
+    function prevSlide() {
+      activeIndex = (activeIndex - 1 + items.length) % items.length;
+      updateCarousel();
+    }
+
+    nextBtn.addEventListener('click', () => {
+      nextSlide();
+      resetAutoSlide();
+    });
+
+    prevBtn.addEventListener('click', () => {
+      prevSlide();
+      resetAutoSlide();
+    });
+
+    dots.forEach((dot, idx) => {
+      dot.addEventListener('click', () => {
+        activeIndex = idx;
+        updateCarousel();
+        resetAutoSlide();
+      });
+    });
+
+    function startAutoSlide() {
+      autoSlideInterval = setInterval(nextSlide, 3000);
+    }
+
+    function resetAutoSlide() {
+      clearInterval(autoSlideInterval);
+      startAutoSlide();
+    }
+
+    updateCarousel();
+    startAutoSlide();
+
+    const helpSearchBar = document.getElementById("helpSearchBar");
+    const helpFaqItems = document.querySelectorAll(".help-faq-item");
+    let helpCurrentlyOpen = null;
+
+    helpFaqItems.forEach(item => {
+      const question = item.querySelector(".help-question");
+      const answer = item.querySelector(".help-answer");
+
+      question.addEventListener("click", () => {
+        if (helpCurrentlyOpen && helpCurrentlyOpen !== answer) {
+          helpCurrentlyOpen.style.display = "none";
+        }
+
+        if (answer.style.display === "block") {
+          answer.style.display = "none";
+          helpCurrentlyOpen = null;
+        } else {
+          answer.style.display = "block";
+          helpCurrentlyOpen = answer;
+        }
+      });
+    });
+
+    helpSearchBar.addEventListener("input", function () {
+      const query = this.value.toLowerCase();
+      helpFaqItems.forEach(item => {
+        const text = item.querySelector(".help-question").textContent.toLowerCase();
+        item.style.display = text.includes(query) ? "block" : "none";
+      });
+    });
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const heading = document.querySelector(".values-heading");
+      const list = document.querySelector(".values-list");
+
+      // Create an Intersection Observer to observe the visibility of the heading and list
+      const observer = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              // Trigger fade-in and movement for the heading
+              entry.target.classList.add("fade-in-heading");
+              observer.unobserve(entry.target); // Stop observing after it has entered the viewport
+            }
+          });
+        },
+        {
+          threshold: 0.5, // Trigger animation when 50% of the element is in the viewport
+        }
+      );
+
+      observer.observe(heading);
+
+      // Observer for the list (with movement animation)
+      const listObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              // Trigger move from left to right for the bullet points
+              entry.target.classList.add("move-left-to-right");
+              observer.unobserve(entry.target); // Stop observing after it has entered the viewport
+            }
+          });
+        },
+        {
+          threshold: 0.5,
+        }
+      );
+
+      listObserver.observe(list);
+    });
+
+    // Update copyright year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Contact form handling
+    document.addEventListener('DOMContentLoaded', function () {
+      const contactForm = document.getElementById('contactForm');
+
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        // Get form data
+        const name = document.getElementById('full-name').value;
+        const email = document.getElementById('email').value;
+        const phone = document.getElementById('phone').value;
+        const message = document.getElementById('message').value;
+
+        // Show success message
+        alert("Thanks for reaching out!");
+
+        // Reset form
+        contactForm.reset();
+      });
+
+      // Subscribe form handling
+      const subscribeForm = document.getElementById('subscribeForm');
+
+      subscribeForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        // Get email
+        const email = this.querySelector('input[type="email"]').value;
+
+        // Show success message
+        alert("Thanks for subscribing!");
+
+        // Reset form
+        this.reset();
+      });
+    });
+  </script>
+
+
+</body>
+
+</html>
